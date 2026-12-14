@@ -16,7 +16,7 @@ tags:
     "Version Control",
     "Munich, Germany",
   ]
-image: "/images/pj15-1.png"
+image: "/images/pj15-2.webp"
 description: "Version control for BIM through a C# Revit add-in. Every committed Revit change becomes a graph rule in an IFC knowledge graph, so any version can be checked out and exported as IFC."
 ---
 
