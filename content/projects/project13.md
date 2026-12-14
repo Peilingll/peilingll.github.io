@@ -11,6 +11,7 @@ tags:
     "BIM",
     "IFC",
     "Digital Twin",
+    "Knowledge Graph",
     "Smart Building",
     "Data Science",
     "Machine Learning",
