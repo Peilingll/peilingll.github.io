@@ -18,7 +18,7 @@
     {{ end }}
 
     {{ with .Params.supervised }}
-      <p class="text-sm text-gray-700"><strong>Supervised by:</strong> {{ . }}</p>
+      <p class="supervised text-sm text-gray-700"><strong>Supervised by:</strong> {{ . | markdownify }}</p>
     {{ end }}
 
     {{ with .Params.Contributors }}
